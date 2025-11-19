@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>2</title>
+</head>
+<body>
+    <h1>счастливый билетик</h1>
+    <script>
+        let ticket = prompt("Введите номер билета из 6 цифр:");
+
+       
+        if (ticket.length !== 6) {
+            alert("Нужно ввести ровно 6 цифр!");
+        } else {
+            let a1 = parseInt(ticket[0]);
+            let a2 = parseInt(ticket[1]);
+            let a3 = parseInt(ticket[2]);
+            let b1 = parseInt(ticket[3]);
+            let b2 = parseInt(ticket[4]);
+            let b3 = parseInt(ticket[5]);
+
+            let sum1 = a1 + a2 + a3;
+            let sum2 = b1 + b2 + b3;
+
+            if (sum1 === sum2) {
+                alert("Билет счастливый");
+            } else {
+                alert("Билет плохой, едь по новой......");
+            }
+        }
+    </script>
+</body>
+</html>
